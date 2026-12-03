@@ -1,0 +1,10 @@
+{
+  "name": "inbox-agent-security-lab",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.ts"
+  }
+}
